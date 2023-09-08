@@ -1,5 +1,8 @@
 # How to setup and run the kick self hosted streaming bot
 
+- Id recommend to use [chocolatey](https://chocolatey.org/) as it will make installing the programs easier.
+Using this we can download python and git from it all in 1 place 
+
 1. Download and install: python 3.11 or later and git
 2. Download the [Latest release]()
 3. Extract the zip to a folder 
