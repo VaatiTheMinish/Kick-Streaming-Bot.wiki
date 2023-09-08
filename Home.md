@@ -1,2 +1,5 @@
 Welcome to the Kick-Streaming-Bot wiki!
-[Setup Guide]
+
+***
+
+[Installation](https://github.com/VaatiTheMinish/Kick-Streaming-Bot/wiki/Installation)
