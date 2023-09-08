@@ -4,7 +4,7 @@
 Using this we can download python and git from it all in 1 place 
 
 1. Download and install: python 3.11 or later and git
-2. Download the [Latest release]()
+2. Download the [Latest code](https://github.com/VaatiTheMinish/Kick-Streaming-Bot/archive/refs/heads/main.zip)
 3. Extract the zip to a folder 
 4. **For Windows 10:**
 
