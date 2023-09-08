@@ -8,7 +8,7 @@ All the non file based commands supports the following args
 ### addcmd
 - addcmd (name) (text)
 
-### edit cmd
+### editcmd
 - addalias (command name) (alias)
 - enabled (command name) (true|false)
 - cost (command name) (int)
