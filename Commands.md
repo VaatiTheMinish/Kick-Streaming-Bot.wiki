@@ -41,7 +41,7 @@ the admin command for managing the users points
 - you can view the sounds with !listsounds, this will return a list of all the sounds
 - you play a sound like !sound sound
 
-## Default Bot Module Settings
+# Default Bot Module Settings
 usage !settings (name)
 
 ### Text-to-Speech (TTS) Settings
