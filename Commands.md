@@ -44,9 +44,8 @@ the admin command for managing the users points
 # Default Bot Module Settings
 usage !settings (name)
 
-### Text-to-Speech (TTS) Settings
+### Text-to-Speech (tts) Settings
 
-### tts
 !settings tts (setting) (value)
 
 > Example: !settings tts enabled off
