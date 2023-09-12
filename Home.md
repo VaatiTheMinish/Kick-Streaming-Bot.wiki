@@ -7,4 +7,4 @@ Welcome to the Kick-Streaming-Bot wiki!
 ## Commands and modules
 [Default Commands](https://github.com/VaatiTheMinish/Kick-Streaming-Bot/wiki/Commands)
 
-[Adding and editing commands](https://github.com/VaatiTheMinish/Kick-Streaming-Bot/wiki/Adding--and-Editing-Commands)
+[the !editcmd](https://github.com/VaatiTheMinish/Kick-Streaming-Bot/wiki/Adding-and-Editing-Commands-(!editcmd))
