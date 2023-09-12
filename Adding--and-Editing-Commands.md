@@ -16,4 +16,6 @@ Permissions work this way which will limit the command to only be ran with the b
 - 4 - moderator
 - 5 - broadcaster
 
+- If we want the !hello command to be moderator only we would run `!editcmd permission hello 4`
+
 
