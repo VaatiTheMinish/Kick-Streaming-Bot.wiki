@@ -3,6 +3,8 @@
 - Id recommend to use [chocolatey](https://chocolatey.org/) as it will make installing the programs easier.
 Using this we can download python and git from it all in 1 place 
 
+- If you would like the ability to use !sound, please download ffpmeg and add to path or place 'ffplay.exe' in the same directory
+
 1. Download and install: python 3.11 or later and git
 2. Download the [Latest code](https://github.com/VaatiTheMinish/Kick-Streaming-Bot/archive/refs/heads/main.zip)
 3. Extract the zip to a folder 
