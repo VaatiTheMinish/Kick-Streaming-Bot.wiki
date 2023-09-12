@@ -6,7 +6,8 @@
 - if we would like  the !hello command to cost 10 points the command would be
 `!editcmd cost hello 10`
 
-Permissions work this way which will limit the command to only be ran with the badge:
+### Permissions 
+The permission system works this way: if a user had mod and the vip badge, they will have a permission level of 4, If a user has the vip and og badge they will have the permission level of 2
 (in order for the permission to work for the users, they must have tbe badge displayed)
 - 0 - Everyone
 - 1 - Vip 
