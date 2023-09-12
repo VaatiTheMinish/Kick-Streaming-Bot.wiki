@@ -21,7 +21,7 @@ Using this we can download python and git from it all in 1 place
 7. Once we are in the setup we will need to press 'y' to recreate the credentials for both credentials and database,
 
 8. It will ask for your channel, the bots credentials, and the database string and name
-- Enter your channel - Here you will put your channel you want the bot to be on
+- Enter your channel - Here you will put your channel you want the bot to be on (Make sure to use the username from the url as kick is weird with - and _)
 - Enter Bot's Email: - Put the email used to login to the bot here
 - Enter Bot's Password: - Put the password used to log into the bot
 
