@@ -1,4 +1,4 @@
-### Adding Commands
+# Adding Commands
 `!addcmd hello Hello World`
 - this will make the command !hello and it will send "hello world"
 
