@@ -35,7 +35,7 @@ cooldown means that it applys to all users, while per user applys to just the se
 - Args: [global|cooldown]
 
 ### message
-Not Required if [File] is set to true
+Not Required if [File](https://github.com/VaatiTheMinish/Kick-Streaming-Bot/wiki/Adding-and-Editing-Commands-(!editcmd)#file) is set to true
 - Usage: `!editcmd message hello hello world!`
 - Args: [string]
 
