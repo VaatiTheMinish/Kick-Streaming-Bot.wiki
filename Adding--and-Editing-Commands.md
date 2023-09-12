@@ -6,13 +6,14 @@
 - if we would like  the !hello command to cost 10 points the command would be
 `!editcmd cost hello 10`
 
-Permissions work this way:
-- 0 - Everyone can run the command
-- 1 -
-- 2 -
-- 3 -
-- 4 -
-- 5 - 
-
+Permissions work this way which will limit the command to only be ran with the badge:
+(in order for the permission to work for the users, they must have tbe badge displayed)
+- 0 - Everyone
+- 1 - Vip 
+- 2 - og
+- 2 - founder
+- 3 - subscriber
+- 4 - moderator
+- 5 - broadcaster
 
 
