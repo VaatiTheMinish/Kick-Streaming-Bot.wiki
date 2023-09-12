@@ -24,8 +24,8 @@ If we want the !hello command to be moderator only we would run `!editcmd permis
 
 
 ### cooldown and cooldowntype
-- The bot has the ability to have commands with a global or per user cooldown
-- global cooldown means that it applys to all users, while per user applys to just the sender of the command
+The bot has the ability to have commands with a global or per user cooldown. 
+cooldown means that it applys to all users, while per user applys to just the sender of the command
 
 - Setting the hello command to have a 2 second cooldown `!editcmd cooldown hello 2`
 - Setting the hello command to a global cooldown  `!editcmd cooldowntype global`
@@ -35,23 +35,23 @@ If we want the !hello command to be moderator only we would run `!editcmd permis
 - Args: [global|cooldown]
 
 ### message
-- Not Required if [File] is set to true
+Not Required if [File] is set to true
 - Usage: `!editcmd message hello hello world!`
 - Args: [string]
 
 ### enabled
-- If the command should be enabled or disabled
+If the command should be enabled or disabled
 - Usage `!editcmd enabled hello false`
 - Args: [true|false]
 
 ### aliases
-- Any additional commands that should also run the same command 
+Any additional commands that should also run the same command 
 
 - Usage: `!editcmd addalias hello helloworld`
 - Args: [string]
 
 ### file
-- If the bot should instead run from the commands/ directory instead of the database
+If the bot should instead run from the commands/ directory instead of the database
 
 - Usage: `!editcmd file hello false`
 - Args: [true|false]
