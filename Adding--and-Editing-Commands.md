@@ -23,3 +23,9 @@ The permission system works this way: if a user had mod and the vip badge, they 
 If we want the !hello command to be moderator only we would run `!editcmd permission hello 4`
 
 
+### cooldown
+### message
+### enabled
+### aliases
+### file
+### cooldowntype
